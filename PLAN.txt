@@ -44,3 +44,68 @@ https://youtube.com/playlist?list=PLkKDBbTQ_-J-wVG3gnOunte5FGMOQWwXx&si=CZ1oMk7b
 
 math for cs 
 https://www.youtube.com/playlist?list=PLUl4u3cNGP61VNvICqk2HXJTonnKgAc9d
+
+//-------
+//-------
+
+// МАТЕМАТИКА
+
+// Логіка і висловлення
+https://studfile.net/preview/7518946/
+
+// Дослідження операцій — лінійне програмування
+https://studfile.net/preview/8975755/
+
+// Комплексні числа
+https://studfile.net/preview/11506227/
+
+// Сигнали й системи — математичний апарат аналізу
+https://studfile.net/preview/9843426/
+https://studfile.net/preview/11452208/
+https://studfile.net/preview/11452209/
+https://studfile.net/preview/11452211/
+
+// Кодування інформації — теоретична основа обробки даних
+https://studfile.net/preview/9067761/
+
+
+// ОФТОП
+
+// Паралельні обчислення
+https://studfile.net/preview/8985298/
+
+// Інженерно-технічне обґрунтування
+https://studfile.net/preview/7832360/
+https://studfile.net/preview/11213664/
+
+// Технічна й апаратна складова
+https://studfile.net/preview/5471204/
+https://studfile.net/preview/12040698/
+https://studfile.net/preview/5470390/
+
+// Загальна контрольна або невизначений конспект
+https://studfile.net/preview/11688073/
+https://studfile.net/preview/5470738/
+https://studfile.net/preview/10375143/
+https://studfile.net/preview/12117111/
+https://studfile.net/preview/7103785/
+
+// Електротехніка й вимірювання
+https://studfile.net/preview/11109574/
+https://studfile.net/preview/12463319/
+https://studfile.net/preview/13866628/
+
+// Комп'ютерні мережі й системи
+https://studfile.net/preview/12284091/
+https://studfile.net/preview/5470123/
+https://studfile.net/preview/11986898/
+https://studfile.net/preview/7839169/
+https://studfile.net/preview/11242460/
+https://studfile.net/preview/10215224/
+
+// Бази даних
+https://studfile.net/preview/5470873/
+https://studfile.net/preview/5470872/
+
+// Мова й освіта
+https://studfile.net/preview/7358060/
